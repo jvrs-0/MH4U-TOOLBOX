@@ -1,71 +1,75 @@
-# MH4U Toolbox
+# 🧰 MH4U Toolbox
 
-**Buka editor:** https://jvrs-0.github.io/mh4u-toolbox/
+🌐 **English** · [Bahasa Indonesia](README.id.md)
 
-Save editor dan database **tidak resmi** untuk **Monster Hunter 4 Ultimate** (3DS), berupa satu halaman HTML. Semuanya berjalan di browser kamu: file save tidak pernah diunggah ke mana pun.
+🔗 **Open the editor:** https://jvrs-0.github.io/mh4u-toolbox/
 
-> **v2.0.0 Beta.** Belum semua fitur teruji penuh. **Selalu backup save sebelum menimpanya.**
+An **unofficial** save editor and database for **Monster Hunter 4 Ultimate** (3DS), in a single HTML page. 🔒 Everything runs in your browser: your save file is never uploaded anywhere.
 
-## Isi toolbox
+> ⚠️ **v2.0.0 Beta.** Not every feature has been fully tested. **Always back up your save before overwriting it.**
 
-Toolbox ini punya empat tab: **Save Editor**, **Salin Save**, **Database**, dan **Catatan**.
+## 📦 What's inside
 
-### Save Editor
+The toolbox has four tabs: **Save Editor**, **Copy Save**, **Database**, and **Notes**.
 
-- Profil hunter: nama, Zenny (ada tombol Zenny maksimal), Hunter Rank, dan HR Points
-- Item Box: cari item, tambah atau ubah item, jadikan 99 per kategori, gabung item ganda, dan preset (Starter kit, semua Jewel, semua Amunisi)
-- Item Pouch 1-3 dan Gunner Pouch: isi atau ubah slot, preset, kosongkan pouch
-- Hapus massal: kosongkan pouch, Item Box, Equipment Box, atau semuanya
-- Equipment Box: tambah atau ganti senjata, armor, dan talisman, atur slot jewel, serta koleksi set armor, senjata, dan talisman siap pakai
-- Editor Palico: ubah nama dan EXP 56 Palico, pasang set equipment, dan salin Palico dari koleksi contoh
-- Equipment yang sedang dipakai (loadout aktif)
-- Editor Guild Quest (WIP)
-- Urungkan perubahan terakhir dan reset semua perubahan
+### 💾 Save Editor
 
-### Salin Save
+- 👤 Hunter profile: name, Zenny (with a max Zenny button), Hunter Rank, and HR Points
+- 📦 Item Box: search items, add or edit items, set to 99 per category, merge duplicate items, and presets (Starter kit, all Jewels, all Ammo)
+- 🎒 Item Pouches 1-3 and Gunner Pouch: fill or edit slots, presets, and empty the pouch
+- 🗑️ Bulk delete: empty the pouches, Item Box, Equipment Box, or everything
+- ⚔️ Equipment Box: add or replace weapons, armor and talismans, set jewel slots, plus ready-to-use collections of armor sets, weapons and talismans
+- 🐱 Palico editor: change the name and EXP of 56 Palicos, equip gear sets, and copy a Palico from the sample collection
+- 🛡️ Currently equipped gear (active loadout)
+- 📜 Guild Quest editor (WIP)
+- ↩️ Undo the last change, or reset all changes
 
-Menyalin data dari satu file save MH4U ke file save lain, lengkap dengan ringkasan sebelum disalin.
+### 🔁 Copy Save
 
-- Bagian yang bisa disalin: info profil, Item Box, Equipment Box, Palico, dan pouch
-- Mode **Gabung** (menambah ke tujuan tanpa menghapus isinya) atau **Ganti** (menimpa seluruh bagian di tujuan)
-- Ada tombol backup untuk file tujuan
+Copies data from one MH4U save file to another, with a summary shown before copying.
 
-### Database
+- 🧩 Parts you can copy: profile info, Item Box, Equipment Box, Palicos, and pouches
+- ➕ **Merge** mode (adds to the destination without deleting what is there) or **Replace** mode (overwrites the whole section in the destination)
+- 💽 A backup button for the destination file
 
-Data game yang bisa dibuka **tanpa file save**: Monsters, Weapons, Armor, Quests, Items, Combining, Locations, Decorations, Skills, dan Wyporium Trade.
+### 📚 Database
 
-### Bahasa
+Game data you can open **without a save file**: Monsters, Weapons, Armor, Quests, Items, Combining, Locations, Decorations, Skills, and Wyporium Trade.
 
-Ada tombol ganti bahasa Indonesia / Inggris.
+### 🌐 Language
 
-## Cara pakai
+There is a button to switch between Indonesian and English.
 
-1. Backup file save aslimu (`user1`, `user2`, atau `user3`).
-2. Buka halaman, pilih file save, lalu ketuk **Unduh backup file asli**.
-3. Lakukan perubahan, lalu ketuk **Terapkan perubahan** bila perlu.
-4. Ketuk **Simpan & unduh file**, ganti nama file kembali ke nama aslinya jika browser mengubahnya, lalu timpa save asli.
+## 🚀 How to use
 
-Halaman memeriksa checksum save sebelum dan sesudah diedit. Jika verifikasi gagal, file tidak diunduh.
+> The button names below are translated from the Indonesian interface, so they may read slightly differently when the app's language is set to English.
 
-## Catatan
+1. 💾 Back up your original save file (`user1`, `user2`, or `user3`).
+2. 📂 Open the page, pick the save file, then tap **Download original backup**.
+3. ✏️ Make your changes, then tap **Apply changes** if needed.
+4. ✅ Tap **Save & download file**, rename the file back to its original name if the browser changed it, then overwrite the original save.
 
-- Pakai file `userX`, bukan file `system`.
-- Jika memindahkan satu file `userX` ke folder lain di 3DS, salin juga file lainnya (termasuk `system`), kalau tidak karakter atau pengaturan bisa hilang.
-- ID item yang tidak dikenal, nilai ekstrem, atau edit pada senjata yang bukan relic bisa menghasilkan item tidak valid. Ubah sedikit demi sedikit dan uji di game.
-- Nama item dan equipment berasal dari daftar komunitas dan mungkin ada yang keliru.
-- Toolbox ini hanya untuk Monster Hunter 4 Ultimate, bukan untuk game Monster Hunter lain.
+🔐 The page checks the save's checksum before and after editing. If verification fails, the file is not downloaded.
 
-## Kredit
+## 📝 Notes
 
-Proyek ini memakai informasi dan data dari proyek open source. Teks lisensi lengkap ada di [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+- 📄 Use the `userX` file, not the `system` file.
+- 📁 If you move a single `userX` file to another folder on a 3DS, copy the other files too (including `system`), otherwise the character or settings may be lost.
+- ⚠️ Unknown item IDs, extreme values, or edits to weapons that are not relics can produce invalid items. Change things bit by bit and test in the game.
+- 🔤 Item and equipment names come from community lists, and some may be wrong.
+- 🎮 This toolbox is only for Monster Hunter 4 Ultimate, not for other Monster Hunter games.
 
-- **mh4edit** oleh Rokumaehn (MIT): format save, ikon equipment, daftar nama. https://github.com/Rokumaehn/mh4edit
-- **MH4U Database** oleh Gathering Hall Studios / DavianCorp (MIT): data skill, batas stack item, dan seluruh isi tab Database. https://github.com/gatheringhallstudios/MonsterHunter4UDatabase
+## 🙏 Credits
 
-Monster Hunter beserta semua nama, gambar, dan ikon terkait adalah milik Capcom. Ini proyek penggemar tidak resmi dan tidak berafiliasi dengan Capcom.
+This project uses information and data from open-source projects. The full license texts are in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
-Dibuat oleh Jvrs._
+- 🛠️ **mh4edit** by Rokumaehn (MIT): save format, equipment icons, name lists. https://github.com/Rokumaehn/mh4edit
+- 🗃️ **MH4U Database** by Gathering Hall Studios / DavianCorp (MIT): skill data, item stack limits, and everything in the Database tab. https://github.com/gatheringhallstudios/MonsterHunter4UDatabase
 
-## Lisensi
+🏷️ Monster Hunter and all related names, images and icons belong to Capcom. This is an unofficial fan project and is not affiliated with Capcom.
 
-MIT, lihat [LICENSE](LICENSE). Komponen pihak ketiga tetap memakai lisensinya masing-masing, lihat [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+✍️ Made by Jvrs._
+
+## ⚖️ License
+
+MIT, see [LICENSE](LICENSE). Third-party components keep their own licenses, see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
