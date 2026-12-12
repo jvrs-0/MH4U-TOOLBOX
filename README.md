@@ -2,7 +2,7 @@
 
 🌐 **English** · [Bahasa Indonesia](README.id.md)
 
-🔗 **Open the editor:** https://jvrs-0.github.io/mh4u-toolbox/
+🔗 **Open the editor:** [https://jvrs-0.github.io/mh4u-toolbox/](https://jvrs-0.github.io/MH4U-TOOLBOX/)
 
 An **unofficial** save editor and database for **Monster Hunter 4 Ultimate** (3DS), in a single HTML page. 🔒 Everything runs in your browser: your save file is never uploaded anywhere.
 
